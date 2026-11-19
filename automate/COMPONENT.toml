@@ -1,0 +1,10 @@
+[component]
+name = "sigmaos-automate"
+description = "Task automation engine (hooks, rules, schedules)"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-utils"
+engine = "automation"
+category = "Utilities"
+language = "rust"
+inspirations = "SigmaOS"
+visibility = "public"
+depends_on = []

@@ -1,0 +1,10 @@
+[component]
+name = "sigmaos-file-writer"
+description = "Minimal distraction-free text writer"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-utils"
+engine = "file_editor"
+category = "Utilities"
+language = "rust"
+inspirations = "SigmaOS"
+visibility = "public"
+depends_on = []

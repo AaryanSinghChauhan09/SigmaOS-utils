@@ -1,0 +1,25 @@
+[package]
+name = "sigmaos-automate"
+version = "0.1.0"
+edition = "2021"
+authors = ["SigmaOS Team"]
+license = "MIT OR Apache-2.0"
+description = "Task automation engine (hooks, rules, schedules)"
+
+[lib]
+name = "sigmaos_automate"
+path = "src/lib.rs"
+
+[[bin]]
+name = "sigmaos-automate"
+path = "src/main.rs"
+
+[dependencies]
+anyhow = "1.0"
+thiserror = "1.0"
+log = "0.4"
+env_logger = "0.10"
+serde = { version = "1.0", features = ["derive"] }
+toml = "0.8"
+
+[dev-dependencies]
