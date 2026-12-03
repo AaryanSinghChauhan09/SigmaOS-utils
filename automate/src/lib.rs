@@ -4,7 +4,7 @@
 //! Provides rule-based background automation: event hooks, cron/interval triggers,
 //! action pipelines (commands, notifications, file ops), and execution logging.
 //!
-//! Inspired by Omarchy's script-centric workflow, Hyprland's dispatch rules,
+//! SigmaOS-native component's script-centric workflow, Hyprland's dispatch rules,
 //! and the Catppuccin Mocha aesthetic of quiet productivity.
 //!
 //! Principles: deterministic evaluation order, pure `std`, zero `unsafe`.

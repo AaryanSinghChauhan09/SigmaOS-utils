@@ -4,7 +4,7 @@
 //! Provides hardware display parameter control (brightness, contrast, ambient light sensors)
 //! with version-controlled configuration state, diffing, and rollback.
 //!
-//! Inspired by Omarchy's declarative system config, Hyprland's per-monitor dynamic dispatch,
+//! SigmaOS-native component's declarative system config, Hyprland's per-monitor dynamic dispatch,
 //! and Catppuccin Mocha's warm display calibration defaults.
 //!
 //! Principles: deterministic display state, pure `std`, zero `unsafe`.

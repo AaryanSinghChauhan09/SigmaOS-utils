@@ -4,7 +4,7 @@
 //! Provides multi-band parametric equalizer curve calculation, audio profile presets,
 //! device gain mapping, and validation.
 //!
-//! Inspired by Omarchy's audio workstation simplicity, Hyprland's low-latency audio sync,
+//! SigmaOS-native component's audio workstation simplicity, Hyprland's low-latency audio sync,
 //! and Catppuccin Mocha's warm acoustic balance.
 //!
 //! Principles: clamp-bounded dB gains, pure `std`, zero `unsafe`.

@@ -4,7 +4,7 @@
 //! Provides folder color tint assignment, Catppuccin Mocha palette mapping,
 //! path metadata lookup, and bulk recoloring rules.
 //!
-//! Inspired by Omarchy's visual file hierarchy, Hyprland's icon tinting,
+//! SigmaOS-native component's visual file hierarchy, Hyprland's icon tinting,
 //! and Catppuccin Mocha's warm pastels (mauve, sapphire, teal, peach, rosewater).
 //!
 //! Principles: path normalization, pure `std`, zero `unsafe`.

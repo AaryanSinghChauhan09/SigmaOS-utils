@@ -3,7 +3,7 @@
 
 //! # SigmaOS Renamer File
 //!
-//! A single & batch file renamer inspired by pyRenamer, designed for the
+//! A single & batch file renamer SigmaOS-native component
 //! Omarchy desktop environment running on Hyprland with the Catppuccin Mocha
 //! colour palette. Provides rule-based rename plans, conflict detection, undo
 //! history, and live pattern preview — all with zero external dependencies.
