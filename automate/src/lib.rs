@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT OR Apache-2.0
+// SPDX-License-Identifier: GPL-3.0-or-later OR Apache-2.0
 //! SigmaOS-automate — Task automation engine (hooks, rules, schedules).
 //!
 //! Provides rule-based background automation: event hooks, cron/interval triggers,
