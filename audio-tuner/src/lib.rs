@@ -29,7 +29,10 @@ impl fmt::Display for TunerError {
     fn fmt(&self, f: &mut fmt::Formatter<'_>) -> fmt::Result {
         match self {
             Self::GainOutOfRange { band, gain_db } => {
-                write!(f, "gain {gain_db} dB for band {band} Hz exceeds limits (-12.0..=+12.0 dB)")
+                write!(
+                    f,
+                    "gain {gain_db} dB for band {band} Hz exceeds limits (-12.0..=+12.0 dB)"
+                )
             }
             Self::ProfileNotFound(p) => write!(f, "audio profile '{p}' not found"),
             Self::DeviceNotFound(d) => write!(f, "audio device '{d}' not found"),
@@ -170,18 +173,27 @@ impl TunerManager {
     }
 
     pub fn get_profile(&self, name: &str) -> Result<&AudioProfile, TunerError> {
-        self.profiles.get(name).ok_or_else(|| TunerError::ProfileNotFound(name.into()))
+        self.profiles
+            .get(name)
+            .ok_or_else(|| TunerError::ProfileNotFound(name.into()))
     }
 
     pub fn register_device(&mut self, dev: AudioDevice) {
         self.devices.insert(dev.id.clone(), dev);
     }
 
-    pub fn apply_profile_to_device(&mut self, device_id: &str, profile_name: &str) -> Result<(), TunerError> {
+    pub fn apply_profile_to_device(
+        &mut self,
+        device_id: &str,
+        profile_name: &str,
+    ) -> Result<(), TunerError> {
         if !self.profiles.contains_key(profile_name) {
             return Err(TunerError::ProfileNotFound(profile_name.into()));
         }
-        let dev = self.devices.get_mut(device_id).ok_or_else(|| TunerError::DeviceNotFound(device_id.into()))?;
+        let dev = self
+            .devices
+            .get_mut(device_id)
+            .ok_or_else(|| TunerError::DeviceNotFound(device_id.into()))?;
         dev.active_profile = profile_name.to_string();
         Ok(())
     }
@@ -202,7 +214,13 @@ mod tests {
 
         // Assert
         assert!(ok.is_ok());
-        assert_eq!(too_high, Err(TunerError::GainOutOfRange { band: 1000, gain_db: 15.0 }));
+        assert_eq!(
+            too_high,
+            Err(TunerError::GainOutOfRange {
+                band: 1000,
+                gain_db: 15.0
+            })
+        );
         assert_eq!(invalid_freq, Err(TunerError::InvalidBandFrequency(999)));
     }
 
@@ -250,14 +268,23 @@ mod tests {
         // Assert
         assert!(ok.is_ok());
         assert_eq!(bad_dev, Err(TunerError::DeviceNotFound("sink-99".into())));
-        assert_eq!(bad_prof, Err(TunerError::ProfileNotFound("UnknownPreset".into())));
+        assert_eq!(
+            bad_prof,
+            Err(TunerError::ProfileNotFound("UnknownPreset".into()))
+        );
     }
 
     #[test]
     fn error_display_formatting() {
         // Arrange
-        let err = TunerError::GainOutOfRange { band: 500, gain_db: 20.0 };
+        let err = TunerError::GainOutOfRange {
+            band: 500,
+            gain_db: 20.0,
+        };
         // Act & Assert
-        assert_eq!(format!("{err}"), "gain 20 dB for band 500 Hz exceeds limits (-12.0..=+12.0 dB)");
+        assert_eq!(
+            format!("{err}"),
+            "gain 20 dB for band 500 Hz exceeds limits (-12.0..=+12.0 dB)"
+        );
     }
 }
