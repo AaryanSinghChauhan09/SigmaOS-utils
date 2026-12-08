@@ -10,9 +10,6 @@ description = "Block domains system-wide via /etc/hosts"
 name = "sigmaos_domain_blocker"
 path = "src/lib.rs"
 
-[[bin]]
-name = "sigmaos-domain-blocker"
-path = "src/main.rs"
 
 [dependencies]
 anyhow = "1.0"

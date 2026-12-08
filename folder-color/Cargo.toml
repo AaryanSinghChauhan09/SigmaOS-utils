@@ -10,9 +10,6 @@ description = "Colour-code folders in the file manager"
 name = "sigmaos_folder_color"
 path = "src/lib.rs"
 
-[[bin]]
-name = "sigmaos-folder-color"
-path = "src/main.rs"
 
 [dependencies]
 anyhow = "1.0"

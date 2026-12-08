@@ -8,9 +8,9 @@
 //! colour palette. Provides rule-based rename plans, conflict detection, undo
 //! history, and live pattern preview — all with zero external dependencies.
 
-use std::collections::{HashMap, HashSet, VecDeque};
+use std::collections::{HashSet, VecDeque};
 use std::fmt;
-use std::path::{Path, PathBuf};
+use std::path::PathBuf;
 
 // ─── Error types ────────────────────────────────────────────────────────────
 
@@ -155,6 +155,10 @@ fn apply_case(s: &str, kind: &CaseKind) -> String {
         CaseKind::TitleCase => s
             .split_whitespace()
             .map(|w| {
+                // Preserve the SigmaOS brand casing.
+                if w.eq_ignore_ascii_case("sigmaos") {
+                    return "SigmaOS".to_string();
+                }
                 let mut chars = w.chars();
                 match chars.next() {
                     None => String::new(),

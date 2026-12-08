@@ -10,9 +10,6 @@ description = "Minimal distraction-free text writer"
 name = "sigmaos_file_writer"
 path = "src/lib.rs"
 
-[[bin]]
-name = "sigmaos-file-writer"
-path = "src/main.rs"
 
 [dependencies]
 anyhow = "1.0"

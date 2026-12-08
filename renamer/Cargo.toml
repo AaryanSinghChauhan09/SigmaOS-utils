@@ -10,9 +10,6 @@ description = "Single & batch file renamer"
 name = "sigmaos_renamer"
 path = "src/lib.rs"
 
-[[bin]]
-name = "sigmaos-renamer"
-path = "src/main.rs"
 
 [dependencies]
 anyhow = "1.0"

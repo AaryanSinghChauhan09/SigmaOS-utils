@@ -10,9 +10,6 @@ description = "Audio tuning utilities"
 name = "sigmaos_audio_tuner"
 path = "src/lib.rs"
 
-[[bin]]
-name = "sigmaos-audio-tuner"
-path = "src/main.rs"
 
 [dependencies]
 anyhow = "1.0"

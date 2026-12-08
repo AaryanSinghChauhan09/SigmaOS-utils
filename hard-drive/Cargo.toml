@@ -10,9 +10,6 @@ description = "Hard drive control utilities"
 name = "sigmaos_hard_drive"
 path = "src/lib.rs"
 
-[[bin]]
-name = "sigmaos-hard-drive"
-path = "src/main.rs"
 
 [dependencies]
 anyhow = "1.0"

@@ -10,9 +10,6 @@ description = "LAN chat server & client"
 name = "sigmaos_chatroom"
 path = "src/lib.rs"
 
-[[bin]]
-name = "sigmaos-chatroom"
-path = "src/main.rs"
 
 [dependencies]
 anyhow = "1.0"

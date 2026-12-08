@@ -10,9 +10,6 @@ description = "Task automation engine (hooks, rules, schedules)"
 name = "sigmaos_automate"
 path = "src/lib.rs"
 
-[[bin]]
-name = "sigmaos-automate"
-path = "src/main.rs"
 
 [dependencies]
 anyhow = "1.0"
