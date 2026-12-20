@@ -1,6 +1,6 @@
 # SigmaOS-utils
 
-SigmaOS sigmaos-utils component
+Unified utilities collection for SigmaOS, providing file tools, network tools, automation, audio utilities, and hardware control in a monorepo structure.
 
 ## Overview
 
