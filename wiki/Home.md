@@ -4,7 +4,7 @@ Unified utilities collection for SigmaOS, providing file tools, network tools, a
 
 ## Overview
 
-`SigmaOS-utils` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-utils` — Unified utilities collection for SigmaOS, providing file tools, network tools, automation, audio utilities, and hardware control in a monorepo structure. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
