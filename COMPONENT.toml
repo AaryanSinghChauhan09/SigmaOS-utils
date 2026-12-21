@@ -10,3 +10,6 @@ description = "Unified utilities collection for SigmaOS, providing file tools, n
 category = "sigmaos"
 branch = "main"
 docs = "github-wiki"
+
+[maturity]
+status = "implemented"
