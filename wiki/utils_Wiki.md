@@ -6,7 +6,7 @@ SigmaOS sigmaos-utils component
 
 SigmaOS-utils is a SigmaOS component. **Kind:** component · **Category:** sigmaos
 
-**Provides:** (none declared)
+**Provides:** `sigmaos-utils`
 
 **Depends on:** (none)
 
