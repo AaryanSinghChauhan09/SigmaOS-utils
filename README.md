@@ -5,6 +5,7 @@
 - **Language:** Rust · **Maturity:** implemented
 - **Implementation:** No source files detected yet (meta/docs scaffold)
 - **Tests:** none detected
+- **Provides:** `sigmaos-utils`
 
 ## Quick start
 
